@@ -4,8 +4,8 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine.UI;
 using UnityEngine;
-using GooglePlayGames;
-using GooglePlayGames.BasicApi;
+// using GooglePlayGames;
+// using GooglePlayGames.BasicApi;
 using UnityEngine.SocialPlatforms;
 
 public class GPSPlay : MonoBehaviour {
@@ -168,9 +168,9 @@ private void GetAchivments(string id) {
     	});
 }
 
-void OnApplicationQuit() {
-		PlayerPrefs.SetInt("Connected", 0);
-		PlayGamesPlatform.Instance.SignOut();
-}
+// void OnApplicationQuit() {
+// 		PlayerPrefs.SetInt("Connected", 0);
+// 		PlayGamesPlatform.Instance.SignOut();
+// }
 
 }

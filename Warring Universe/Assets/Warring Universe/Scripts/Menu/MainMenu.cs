@@ -71,7 +71,7 @@ public GameObject LanguageStartPage;
 // Max Ads Watch
 int MaxAds;
 int PickRewardAds;
-public RewardedAdsMenu RewAds;
+// public RewardedAdsMenu RewAds;
 int Connected;
 int CoinsBonus;
 public float TimerDouble;

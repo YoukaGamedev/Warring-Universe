@@ -47,7 +47,7 @@ public GameObject GameOverMenu;
 public GameObject BestScore;
 public GameObject GeneratorMES;
 public GameObject GeneratorMiniMeteo;
-public RewardedAdsPlay RewAds; // Death?
+// public RewardedAdsPlay RewAds; // Death?
 // Upgrade Parameters Ship
 public int NumShip;
 public string NameSelectedShipScript;
@@ -126,7 +126,7 @@ void Start() {
 		GeneratorMES.SetActive(true);
 		GeneratorMiniMeteo.SetActive(true);
 		ArmorOnShip = 0;
-		RewAds = GameObject.Find("Main Camera").GetComponent<RewardedAdsPlay>();
+		// RewAds = GameObject.Find("Main Camera").GetComponent<RewardedAdsPlay>();
 		isReadytoFire = true;
 		isFire = false;
 		

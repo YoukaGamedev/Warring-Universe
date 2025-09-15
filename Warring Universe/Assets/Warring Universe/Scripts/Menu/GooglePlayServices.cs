@@ -6,8 +6,8 @@ using System.Net;
 using System.Net.NetworkInformation;
 using UnityEngine.UI;
 using UnityEngine;
-using GooglePlayGames;
-using GooglePlayGames.BasicApi;
+// using GooglePlayGames;
+// using GooglePlayGames.BasicApi;
 using UnityEngine.SocialPlatforms;
 
 public class GooglePlayServices : MonoBehaviour {
@@ -104,7 +104,7 @@ public void UpdateStart() {
 }
 
 void Connection() {
-		PlayGamesPlatform.Activate();
+		// PlayGamesPlatform.Activate();
 		Social.localUser.Authenticate((bool success) => {
         	if(success) {
 				print("Welcome!");
@@ -202,9 +202,9 @@ private void GetAchivments(string id) {
     	});
 }
 
-void OnApplicationQuit() {
-		PlayerPrefs.SetInt("Connected", 0);
-		PlayGamesPlatform.Instance.SignOut();
-}
+// void OnApplicationQuit() {
+// 		PlayerPrefs.SetInt("Connected", 0);
+// 		PlayGamesPlatform.Instance.SignOut();
+// }
 
 }
