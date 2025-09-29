@@ -85,7 +85,7 @@ public class MenuLanguage : MonoBehaviour {
 	void Start () {
 		VersionGame = "1.5.8";
 		sm = GameObject.Find("PlayZone").GetComponent<SoundManager>();
-		ConAds = PlayerPrefs.GetInt("ConAds", 0);
+		// ConAds = PlayerPrefs.GetInt("ConAds", 0);
 		Language = PlayerPrefs.GetString("Language", "Start");
 		if(Language == "Start") {
 			EngChek.SetActive(false);
@@ -112,10 +112,10 @@ public void RussianStart() {
 		PlayerPrefs.SetString("Language", Language);
 		Russian();
 		LanguageStartPage.SetActive(false);
-		if(ConAds == 0) {
-		PlayerPrefs.SetInt("ConAds", 1);
-		Menu.ConnectedAds();
-		}
+		// // if(ConAds == 0) {
+		// // PlayerPrefs.SetInt("ConAds", 1);
+		// // Menu.ConnectedAds();
+		// }
 }
 	
 public void Russian() {
@@ -130,11 +130,11 @@ public void Russian() {
 		HighScore.text = "РЕКОРД";
 		SelectedShip.text = "ВЫБРАННЫЙ КОРАБЛЬ:";
 		// Wait Ads
-		GetReward.text = "ПОЛУЧИТЬ НАГРАДУ";
-		GetReward.fontSize = 33;
-		WaitText.text = "ПОЖАЛУЙСТА ПОДОЖДИТЕ";
-		WaitText.fontSize = 27;
-		SecText.text = "СЕК";
+		// GetReward.text = "ПОЛУЧИТЬ НАГРАДУ";
+		// GetReward.fontSize = 33;
+		// WaitText.text = "ПОЖАЛУЙСТА ПОДОЖДИТЕ";
+		// WaitText.fontSize = 27;
+		// SecText.text = "СЕК";
 		// Play
 		Play.text = "ИГРАТЬ";
 		Play1.text = "ИГРАТЬ";
@@ -207,10 +207,10 @@ public void EnglishStart() {
 		Language = "Eng";
 		PlayerPrefs.SetString("Language", Language);
 		LanguageStartPage.SetActive(false);
-		if(ConAds == 0) {
-		PlayerPrefs.SetInt("ConAds", 1);
-		Menu.ConnectedAds();
-		}
+		// if(ConAds == 0) {
+		// PlayerPrefs.SetInt("ConAds", 1);
+		// Menu.ConnectedAds();
+		// }
 }
 public void English() {
 		if(Language == "Ru") {
@@ -225,11 +225,11 @@ public void English() {
 		HighScore.text = "HIGH SCORE";
 		SelectedShip.text = "SELECTED SHIP:";
 		// Wait Ads
-		GetReward.text = "GET REWARD";
-		GetReward.fontSize = 35;
-		WaitText.text = "PLEASE WAIT";
-		WaitText.fontSize = 35;
-		SecText.text = "SEC";
+		// GetReward.text = "GET REWARD";
+		// GetReward.fontSize = 35;
+		// WaitText.text = "PLEASE WAIT";
+		// WaitText.fontSize = 35;
+		// SecText.text = "SEC";
 		// Play
 		Play.text = "PLAY";
 		Play1.text = "PLAY";

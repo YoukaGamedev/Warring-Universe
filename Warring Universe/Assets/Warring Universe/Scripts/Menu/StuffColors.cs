@@ -19,25 +19,25 @@ public void ShipColors() {
 	SaveSelectedShipMenu = PlayerPrefs.GetInt("SaveSelectedShipMenu", 1);
 	ColorSelectMenu = SaveSelectedShipMenu - 1;
 	PlayerPrefs.SetInt("ColorSelectMenu", ColorSelectMenu);
-	Menu.ConnectedAds();
+	// Menu.ConnectedAds();
 }
 
-public void Store() {
-	//White
-	if(StoreBtn == true) {
-		ShipColors();
-		StoreBtn = false;
-		Menu.ConnectedAds();
-		return;
-	}
-	if(StoreBtn == false) {
-		PlayerPrefs.SetInt("ColorSelectMenu", 6);
-		StoreBtn = true;
-		OptionsBtn = false;
-		AboutBtn = false;
-		return;
-	}
-}
+// public void Store() {
+// 	//White
+// 	if(StoreBtn == true) {
+// 		ShipColors();
+// 		StoreBtn = false;
+// 		Menu.ConnectedAds();
+// 		return;
+// 	}
+// 	if(StoreBtn == false) {
+// 		PlayerPrefs.SetInt("ColorSelectMenu", 6);
+// 		StoreBtn = true;
+// 		OptionsBtn = false;
+// 		AboutBtn = false;
+// 		return;
+// 	}
+// }
 
 public void GameStore() {
 	// Gold
@@ -81,25 +81,25 @@ public void UpgradeStore() {
 	}
 }
 
-public void Settings() {
-	// Green
-	if(OptionsBtn == true) {
-		ShipColors();
-		OptionsBtn = false;
-		Menu.ConnectedAds();
-		return;
-	}
-	if(OptionsBtn == false) {
-		PlayerPrefs.SetInt("ColorSelectMenu", 1);
-		OptionsBtn = true;
-		StoreBtn = false;
-		AboutBtn = false;
-		GameStoreBtn = false;
-		ShipStoreBtn = false;
-		UpgradeStoreBtn = false;
-		return;
-	}
-}
+// public void Settings() {
+// 	// Green
+// 	if(OptionsBtn == true) {
+// 		ShipColors();
+// 		OptionsBtn = false;
+// 		Menu.ConnectedAds();
+// 		return;
+// 	}
+// 	if(OptionsBtn == false) {
+// 		PlayerPrefs.SetInt("ColorSelectMenu", 1);
+// 		OptionsBtn = true;
+// 		StoreBtn = false;
+// 		AboutBtn = false;
+// 		GameStoreBtn = false;
+// 		ShipStoreBtn = false;
+// 		UpgradeStoreBtn = false;
+// 		return;
+// 	}
+// }
 
 public void Purchases() {
 	// Pink
@@ -112,24 +112,24 @@ public void Purchases() {
 	AboutBtn = false;
 }
 
-public void About() {
-	// Red
-	if(AboutBtn == true) {
-		ShipColors();
-		AboutBtn = false;
-		Menu.ConnectedAds();
-		return;
-	}
-	if(AboutBtn == false) {
-		PlayerPrefs.SetInt("ColorSelectMenu", 4);
-		AboutBtn = true;
-		StoreBtn = false;
-		OptionsBtn = false;
-		GameStoreBtn = false;
-		ShipStoreBtn = false;
-		UpgradeStoreBtn = false;
-		return;
-	}
-}
+// public void About() {
+// 	// Red
+// 	if(AboutBtn == true) {
+// 		ShipColors();
+// 		AboutBtn = false;
+// 		Menu.ConnectedAds();
+// 		return;
+// 	}
+// 	if(AboutBtn == false) {
+// 		PlayerPrefs.SetInt("ColorSelectMenu", 4);
+// 		AboutBtn = true;
+// 		StoreBtn = false;
+// 		OptionsBtn = false;
+// 		GameStoreBtn = false;
+// 		ShipStoreBtn = false;
+// 		UpgradeStoreBtn = false;
+// 		return;
+// 	}
+// }
 
 }

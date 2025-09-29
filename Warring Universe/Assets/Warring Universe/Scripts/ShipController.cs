@@ -182,10 +182,34 @@ void Update() {
 		ScoreCount.text = ScoreC.ToString();
 		ScoreCountOver.text = ScoreC.ToString();
 
-		Vector2 curPos = transform.localPosition;
-		curPos.y = Mathf.Clamp(transform.localPosition.y,minY,maxY);
-		curPos.x = Mathf.Clamp(transform.localPosition.x,minX,maxX);
-		transform.localPosition = curPos;
+		// 🚀 GERAK PAKAI WASD
+		float moveX = 0f;
+		float moveY = 0f;
+
+		if (Input.GetKey(KeyCode.W)) moveY = 1f;
+		if (Input.GetKey(KeyCode.S)) moveY = -1f;
+		if (Input.GetKey(KeyCode.A)) moveX = -1f;
+		if (Input.GetKey(KeyCode.D)) moveX = 1f;
+
+		Vector2 moveDir = new Vector2(moveX, moveY).normalized;
+		transform.Translate(moveDir * SpeedShip * Time.deltaTime, Space.World);
+
+    	Vector2 curPos = transform.localPosition;
+    	curPos.y = Mathf.Clamp(curPos.y, minY, maxY);
+    	curPos.x = Mathf.Clamp(curPos.x, minX, maxX);
+    	transform.localPosition = curPos;
+
+		// 🔫 SHOOT SAAT KLIK KIRI
+    	if (Input.GetMouseButton(0) && isReadytoFire) {
+        	isFire = true;
+    	} else {
+        	isFire = false;
+    	}
+
+		// 💣 ROCKET SAAT KLIK KANAN
+    	if (Input.GetMouseButtonDown(1)) {
+        RocketShoot();
+    	}
 
 		if(ArmorC > 0) {
 		if(ArmorOnShip < ArmMax) {
@@ -281,6 +305,7 @@ void GameOver() {
 		if(ScoreSave <= ScoreC) {
 			BestScore.SetActive(true);
 		}
+		ScoreManagerGINVO.Instance.SubmitPlayerScore(ScoreC);
 }
 
 void OnOffGun(int gun) {

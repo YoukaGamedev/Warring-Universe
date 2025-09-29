@@ -78,14 +78,14 @@ IEnumerator CheckInternetConnection(Action<bool> action){
             action (false);
             print("NeMolodec ;(");
 			PlayerPrefs.SetInt("Connected", 0);
-			Menu.ConnectedAds();
+			// Menu.ConnectedAds();
 		} else {
             action (true);
             print("Molodec ;)");
 			PlayerPrefs.SetInt("Connected", 1);
 			ConAds = PlayerPrefs.GetInt("ConAds", 0);
 			if(ConAds == 1) {
-			Menu.ConnectedAds();
+			// Menu.ConnectedAds();
 			}
         }
 }
