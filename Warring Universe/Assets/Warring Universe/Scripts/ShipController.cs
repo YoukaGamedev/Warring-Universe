@@ -97,10 +97,10 @@ void Start() {
 		Connected = PlayerPrefs.GetInt("Connected", 0);
 
 		// Parameters Fly Ship
-		minY = PlayerPrefs.GetFloat("minY_FlyShip",-3.2f);
-		maxY = PlayerPrefs.GetFloat("maxY_FlyShip",3.2f);
-		minX = PlayerPrefs.GetFloat("minX_FlyShip",-7.8f);
-		maxX = PlayerPrefs.GetFloat("maxX_FlyShip",7.8f);
+		minY = PlayerPrefs.GetFloat("minY_FlyShip",-7.8f);
+		maxY = PlayerPrefs.GetFloat("maxY_FlyShip",7.8f);
+		minX = PlayerPrefs.GetFloat("minX_FlyShip",-3.2f);
+		maxX = PlayerPrefs.GetFloat("maxX_FlyShip",3.2f);
 
 		NumShip = PlayerPrefs.GetInt("SelectedShip",1);
 		NameSelectedShipScript = PlayerPrefs.GetString("NameSelectedShipScript","Hawk1");
@@ -133,7 +133,7 @@ void Start() {
 		// Loading Parameters
 		HealthShip = PlayerPrefs.GetInt("ShipHealthShip",250);
 		HealthShipMax = PlayerPrefs.GetInt("ShipHealthShip",250);
-		SpeedShip = PlayerPrefs.GetFloat("ShipSpeedShip",2.55f);
+		SpeedShip = PlayerPrefs.GetFloat("ShipSpeedShip",5.55f);
 		DamageBullet = PlayerPrefs.GetInt("ShipDamageBullet",25);
 		SpeedShoot = PlayerPrefs.GetFloat("ShipSpeedShoot",1f);
 		HealthRocket = PlayerPrefs.GetInt("ShipHealthRocket",1);
@@ -186,17 +186,17 @@ void Update() {
 		float moveX = 0f;
 		float moveY = 0f;
 
-		if (Input.GetKey(KeyCode.W)) moveY = 1f;
-		if (Input.GetKey(KeyCode.S)) moveY = -1f;
-		if (Input.GetKey(KeyCode.A)) moveX = -1f;
-		if (Input.GetKey(KeyCode.D)) moveX = 1f;
+		if (Input.GetKey(KeyCode.W)) moveY = SpeedShip;
+		if (Input.GetKey(KeyCode.S)) moveY = -SpeedShip;
+		if (Input.GetKey(KeyCode.A)) moveX = -SpeedShip;
+		if (Input.GetKey(KeyCode.D)) moveX = SpeedShip;
 
 		Vector2 moveDir = new Vector2(moveX, moveY).normalized;
 		transform.Translate(moveDir * SpeedShip * Time.deltaTime, Space.World);
 
     	Vector2 curPos = transform.localPosition;
-    	curPos.y = Mathf.Clamp(curPos.y, minY, maxY);
-    	curPos.x = Mathf.Clamp(curPos.x, minX, maxX);
+    	curPos.y = Mathf.Clamp(curPos.y, -5, 5);
+    	curPos.x = Mathf.Clamp(curPos.x, -5, 3);
     	transform.localPosition = curPos;
 
 		// 🔫 SHOOT SAAT KLIK KIRI
@@ -254,17 +254,17 @@ void TimerDoubleCoins() {
 		PlayerPrefs.SetFloat("TimerDouble", TimerDouble);
 }	
 
-void DoubleCoins() {
-		DoubleCoinBtn.SetActive(true);
-		NeDoubleCoinBtn.SetActive(true);
-		DoubleNextBtn.SetActive(false);
-		Time.timeScale = 0.5f;
-		GeneratorMES.SetActive(false);
-		CoinsForGameC = CoinsC - CoinsD;
-		PlayerPrefs.SetInt("CoinsForGame", CoinsForGameC);
-		CoinsForGameCount.text = CoinsForGameC.ToString();
-		Save();	
-} 
+// void DoubleCoins() {
+// 		DoubleCoinBtn.SetActive(true);
+// 		NeDoubleCoinBtn.SetActive(true);
+// 		DoubleNextBtn.SetActive(false);
+// 		Time.timeScale = 0.5f;
+// 		GeneratorMES.SetActive(false);
+// 		CoinsForGameC = CoinsC - CoinsD;
+// 		PlayerPrefs.SetInt("CoinsForGame", CoinsForGameC);
+// 		CoinsForGameCount.text = CoinsForGameC.ToString();
+// 		Save();	
+// } 
 
 public void NeDoubleBtn() {
 		ScoreC = PlayerPrefs.GetInt("ScoreOver",0);
@@ -435,12 +435,6 @@ void DeathShip() {
 	GPSPlay.StartAchivments();
 	GeneratorMES.SetActive(false);
 	GeneratorMiniMeteo.SetActive(false);
-	TimerDouble = PlayerPrefs.GetFloat("TimerDouble", 0);
-	if(Connected == 1 && TimerDouble <= 0) {
-		Save();
-		DoubleCoinsMenu.SetActive(true);
-		DoubleCoins();
-	}
 	if(Connected == 0) {
 		GameOver();
 	}
