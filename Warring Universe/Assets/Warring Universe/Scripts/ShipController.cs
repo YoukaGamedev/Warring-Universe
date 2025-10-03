@@ -432,7 +432,7 @@ void DeathShip() {
 	PlayerPrefs.SetInt("ScoreOver",ScoreC);
 	sm.PlaySound(0);
 	Destroy(gameObject);
-	GPSPlay.StartAchivments();
+	// GPSPlay.StartAchivments();
 	GeneratorMES.SetActive(false);
 	GeneratorMiniMeteo.SetActive(false);
 	if(Connected == 0) {

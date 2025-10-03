@@ -104,69 +104,69 @@ void Start () {
 		}
 }
 
-public void StartAchivments() {
-		// Achivments
-			// Start Game
-			Language = PlayerPrefs.GetString("Language", "Start");
-			if(Language != "Start") GetAchivments(Welcome);
-			PlayGame = PlayerPrefs.GetInt("PlayGame",0);
-			if(PlayGame >= 1) GetAchivments(FirstGame);
-			// Score
-			Score = PlayerPrefs.GetInt("HighScore",0);
-			if(Score >= 5000) GetAchivments(Score5k);
-			if(Score >= 25000) GetAchivments(Score25k);
-			if(Score >= 250000) GetAchivments(Score250k);
-			if(Score >= 1000000) GetAchivments(Score1000k);
-			// Coins
-			Coins = PlayerPrefs.GetInt("Coins",0);
-			if(Coins >= 100) GetAchivments(Coins100);
-			if(Coins >= 1000) GetAchivments(Coins1k);
-			if(Coins >= 10000) GetAchivments(Coins10k);
-			if(Coins >= 100000) GetAchivments(Coins100k);
-			if(Coins >= 1000000) GetAchivments(Coins1000k);
-			// Kills Enemy
-			KillsEnemy = PlayerPrefs.GetInt("KillsEnemy",0);
-			if(KillsEnemy >= 500) GetAchivments(KillEnemy500);
-			if(KillsEnemy >= 5000) GetAchivments(KillEnemy5000);
-			if(KillsEnemy >= 50000) GetAchivments(KillEnemy50000);
-			// Bang Meteorites
-			BangMeteorites = PlayerPrefs.GetInt("BangMeteorites",0);
-			if(BangMeteorites >= 10) GetAchivments(BangMeteorite10);
-			if(BangMeteorites >= 50) GetAchivments(BangMeteorite50);
-			if(BangMeteorites >= 250) GetAchivments(BangMeteorite250);
-			// Play Game
-			PlayGame = PlayerPrefs.GetInt("PlayGame",0);
-			if(PlayGame >= 10) GetAchivments(PlayedGame10);
-			if(PlayGame >= 50) GetAchivments(PlayedGame50);
-			if(PlayGame >= 250) GetAchivments(PlayedGame250);
-			// Buy Ships
-			Hawk = PlayerPrefs.GetInt("HawkAchievement", 1);
-			Osprey = PlayerPrefs.GetInt("OspreyAchievement", 0);
-			Eagle = PlayerPrefs.GetInt("EagleAchievement", 0);
-			Falcon = PlayerPrefs.GetInt("FalconAchievement", 0);
-			if(Hawk == 3) GetAchivments(CollectorHawk);
-			if(Osprey == 3) GetAchivments(CollectorOsprey);
-			if(Eagle == 3) GetAchivments(CollectorEagle);
-			if(Falcon == 3) GetAchivments(CollectorFalcon);
-			// Watch Ads
-			WatchAds = PlayerPrefs.GetInt("WatchAds",0);  
-			if(WatchAds >= 10) GetAchivments(WatchAds10);
-			if(WatchAds >= 50) GetAchivments(WatchAds50);
-			if(WatchAds >= 100) GetAchivments(WatchAds100);
-}
-public void AchivmentButton() {
-		Social.ShowAchievementsUI();
-}
+// public void StartAchivments() {
+// 		// Achivments
+// 			// Start Game
+// 			Language = PlayerPrefs.GetString("Language", "Start");
+// 			if(Language != "Start") GetAchivments(Welcome);
+// 			PlayGame = PlayerPrefs.GetInt("PlayGame",0);
+// 			if(PlayGame >= 1) GetAchivments(FirstGame);
+// 			// Score
+// 			Score = PlayerPrefs.GetInt("HighScore",0);
+// 			if(Score >= 5000) GetAchivments(Score5k);
+// 			if(Score >= 25000) GetAchivments(Score25k);
+// 			if(Score >= 250000) GetAchivments(Score250k);
+// 			if(Score >= 1000000) GetAchivments(Score1000k);
+// 			// Coins
+// 			Coins = PlayerPrefs.GetInt("Coins",0);
+// 			if(Coins >= 100) GetAchivments(Coins100);
+// 			if(Coins >= 1000) GetAchivments(Coins1k);
+// 			if(Coins >= 10000) GetAchivments(Coins10k);
+// 			if(Coins >= 100000) GetAchivments(Coins100k);
+// 			if(Coins >= 1000000) GetAchivments(Coins1000k);
+// 			// Kills Enemy
+// 			KillsEnemy = PlayerPrefs.GetInt("KillsEnemy",0);
+// 			if(KillsEnemy >= 500) GetAchivments(KillEnemy500);
+// 			if(KillsEnemy >= 5000) GetAchivments(KillEnemy5000);
+// 			if(KillsEnemy >= 50000) GetAchivments(KillEnemy50000);
+// 			// Bang Meteorites
+// 			BangMeteorites = PlayerPrefs.GetInt("BangMeteorites",0);
+// 			if(BangMeteorites >= 10) GetAchivments(BangMeteorite10);
+// 			if(BangMeteorites >= 50) GetAchivments(BangMeteorite50);
+// 			if(BangMeteorites >= 250) GetAchivments(BangMeteorite250);
+// 			// Play Game
+// 			PlayGame = PlayerPrefs.GetInt("PlayGame",0);
+// 			if(PlayGame >= 10) GetAchivments(PlayedGame10);
+// 			if(PlayGame >= 50) GetAchivments(PlayedGame50);
+// 			if(PlayGame >= 250) GetAchivments(PlayedGame250);
+// 			// Buy Ships
+// 			Hawk = PlayerPrefs.GetInt("HawkAchievement", 1);
+// 			Osprey = PlayerPrefs.GetInt("OspreyAchievement", 0);
+// 			Eagle = PlayerPrefs.GetInt("EagleAchievement", 0);
+// 			Falcon = PlayerPrefs.GetInt("FalconAchievement", 0);
+// 			if(Hawk == 3) GetAchivments(CollectorHawk);
+// 			if(Osprey == 3) GetAchivments(CollectorOsprey);
+// 			if(Eagle == 3) GetAchivments(CollectorEagle);
+// 			if(Falcon == 3) GetAchivments(CollectorFalcon);
+// 			// Watch Ads
+// 			WatchAds = PlayerPrefs.GetInt("WatchAds",0);  
+// 			if(WatchAds >= 10) GetAchivments(WatchAds10);
+// 			if(WatchAds >= 50) GetAchivments(WatchAds50);
+// 			if(WatchAds >= 100) GetAchivments(WatchAds100);
+// }
+// public void AchivmentButton() {
+// 		Social.ShowAchievementsUI();
+// }
 
-public void LeaderBoardButton() {
-		Social.ShowLeaderboardUI();
-}
+// public void LeaderBoardButton() {
+// 		Social.ShowLeaderboardUI();
+// }
 
-private void GetAchivments(string id) {
-		Social.ReportProgress(id, 100.0f, (bool success) => {
-      	if(success) print("Great!" + id);
-    	});
-}
+// private void GetAchivments(string id) {
+// 		Social.ReportProgress(id, 100.0f, (bool success) => {
+//       	if(success) print("Great!" + id);
+//     	});
+// }
 
 // void OnApplicationQuit() {
 // 		PlayerPrefs.SetInt("Connected", 0);
