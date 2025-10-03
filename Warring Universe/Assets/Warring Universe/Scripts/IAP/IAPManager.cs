@@ -235,6 +235,16 @@ using UnityEngine;
         //     Debug.Log(string.Format("OnPurchaseFailed: FAIL. Product: '{0}', PurchaseFailureReason: {1}", product.definition.storeSpecificId, failureReason));
         // }
 
+        // public void PurchThanks() {
+        //     sm.PlaySound(0);
+        //     if(Purch == true) {
+        //         PurchasesStore.SetActive(true);
+        //         Thanks.SetActive(false);
+        //         Purch = false;
+        //         return;
+        //     }
+        //     if(Purch == false) {
+        //         PurchasesStore.SetActive(false);
         //         Thanks.SetActive(true);
         //         Purch = true;
         //         return;
