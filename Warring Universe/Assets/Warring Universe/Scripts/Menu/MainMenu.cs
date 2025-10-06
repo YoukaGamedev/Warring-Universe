@@ -217,10 +217,10 @@ public void UpdateStart() {
 // 		}
 // }	
 
-void TimerDoubleCoins() {
-		TimerDouble -= Time.deltaTime;
-		PlayerPrefs.SetFloat("TimerDouble", TimerDouble);
-}	
+// void TimerDoubleCoins() {
+// 		TimerDouble -= Time.deltaTime;
+// 		PlayerPrefs.SetFloat("TimerDouble", TimerDouble);
+// }	
 
 public void Play() {
 		OfforOnMenu(false);
