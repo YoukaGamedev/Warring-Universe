@@ -67,7 +67,7 @@ public GameObject HawkS;
 public GameObject OspreyS; 
 public GameObject EagleS; 
 public GameObject FalconS; 
-
+	/* 
 IEnumerator CheckInternetConnection(Action<bool> action){
         WWW www = new WWW("http://google.com");
         yield return www;
@@ -81,7 +81,7 @@ IEnumerator CheckInternetConnection(Action<bool> action){
             print("Molodec ;)");
 			PlayerPrefs.SetInt("Connected", 1);
 			}
-}
+}*/
 
 void Start () {
 		//Internet Connected

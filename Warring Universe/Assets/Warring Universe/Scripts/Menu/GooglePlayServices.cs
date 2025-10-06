@@ -1,4 +1,4 @@
-﻿using System;
+﻿/*using System;
 using System.Globalization;
 using System.Collections;
 using System.Collections.Generic;
@@ -69,7 +69,7 @@ int LevelsLeaderBoard;
 // Connected
 public MainMenu Menu;
 int ConAds;
-
+	/*
 IEnumerator CheckInternetConnection(Action<bool> action){
         WWW www = new WWW("http://google.com");
         yield return www;
@@ -207,4 +207,4 @@ private void GetAchivments(string id) {
 // 		PlayGamesPlatform.Instance.SignOut();
 // }
 
-}
+}*/
