@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Warring Universe.sln"
+    "dotnet.defaultSolution": "Warring Universe.slnx"
 }
